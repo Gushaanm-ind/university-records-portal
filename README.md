@@ -54,8 +54,10 @@ portal/      config, db, security, audit, credentials, blueprints,
              repositories, services, templates, static
 scripts/     seed, demo passwords, table viewer, smoke test
 tests/       221 cases
-docs/        GUIDE (usage), REFERENCE (design/security/MySQL), HANDOFF (state)
+docs/        REFERENCE (design/security/MySQL), HANDOFF (state)
 ```
+
+Personal setup notes are kept locally and are not published.
 
 ## Security Notes
 

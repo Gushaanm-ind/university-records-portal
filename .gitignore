@@ -15,6 +15,9 @@ venv/
 university.db
 CREDENTIALS.txt
 
+# Personal setup notes, kept on disk but never published
+docs/GUIDE.md
+
 # Local restore points and the launcher's pid/log folder
 .checkpoints/
 .run/
